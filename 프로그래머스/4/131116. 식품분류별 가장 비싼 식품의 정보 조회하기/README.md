@@ -169,3 +169,7 @@
       </table>
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
+>
+> ### 메모
+> 윈도우 함수 문법 RANK() OVER (PARTITION BY (컬럼) ORDER BY (컬럼) ASC/DESC) 좀 외우자
+> CATEGORY IN을 WHERE절 서브쿼리 안에 썼으면 랭크 매기는 데 불필요한 연산 덜 할수 있었다
