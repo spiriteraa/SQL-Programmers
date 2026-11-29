@@ -230,3 +230,6 @@
 
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
+>
+> ### 메모
+> 문자열 찾기 (NOT) LIKE '%글자%' : 앞에 %는 앞에 뭐가 오든 상관없다, 뒤에 %는 뒤에 뭐가 오든 상관없다
