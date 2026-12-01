@@ -15,3 +15,6 @@
 2026년 12월 01일 18:52:51
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
+>
+> ### 메모
+> 같은 행의 정보를 합치는(가로) CONCAT, 여러 행의 같은 열 정보를 합치는(세로) GROUP_CONCAT
