@@ -15,3 +15,6 @@
 2026년 12월 06일 16:49:17
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
+>
+> ### 메모
+> ORDER BY에도 함수를 쓸수있다. 그러면 서브쿼리 안썼어도 됐다
