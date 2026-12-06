@@ -15,3 +15,6 @@
 2026년 12월 06일 16:40:41
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
+>
+> ### 메모
+> 테이블 합칠때 UNION ALL도 있다
